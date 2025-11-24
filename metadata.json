@@ -1,0 +1,5 @@
+{
+  "name": "Finsight AI",
+  "description": "A lightweight financial automation web app with Profit-First allocations, forecasting, and Gemini-powered insights using dummy data.",
+  "requestFramePermissions": []
+}
